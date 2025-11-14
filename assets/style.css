@@ -1,0 +1,248 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #111;
+    color: #eee;
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    width: 90%;
+    max-width: 850px;
+    margin: 40px auto 50px auto;
+    padding: 25px;
+    background: #1a1a1a;
+    border-radius: 10px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.6);
+}
+
+header {
+    background: #000;
+    padding: 18px 0 12px 0;
+    text-align: center;
+    color: #ff4d4d;
+    border-bottom: 1px solid #222;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: #eee;
+    text-decoration: none;
+    padding: 7px 12px;
+    border-radius: 4px;
+    margin: 0 6px;
+    transition: 0.2s;
+    background: #222;
+}
+
+nav a:hover {
+    background: #ff4d4d;
+    color: #000;
+}
+
+.usuario-logado {
+    font-size: 13px;
+    margin-top: 6px;
+    color: #aaa;
+}
+
+h2 {
+    color: #ff4d4d;
+    border-left: 4px solid #ff4d4d;
+    padding-left: 10px;
+    margin-top: 0;
+}
+
+label {
+    font-weight: bold;
+    color: #ff4d4d;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 10px;
+    background: #0f0f0f;
+    border: 1px solid #333;
+    color: #eee;
+    border-radius: 6px;
+    font-size: 14px;
+    margin-bottom: 16px;
+    transition: 0.2s;
+}
+
+input:focus,
+select:focus {
+    border-color: #ff4d4d;
+    outline: none;
+    box-shadow: 0 0 6px rgba(255, 77, 77, 0.4);
+}
+
+button,
+a.botao {
+    background: #ff4d4d;
+    color: #000;
+    border: none;
+    padding: 10px 17px;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+    display: inline-block;
+}
+
+button:hover,
+a.botao:hover {
+    background: #ff7373;
+}
+
+a.cancelar {
+    background: #333;
+    color: #eee;
+}
+
+a.cancelar:hover {
+    background: #555;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+    background: #151515;
+    border-radius: 6px;
+    overflow: hidden;
+    font-size: 14px;
+}
+
+th {
+    background: #ff4d4d;
+    color: #000;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #222;
+}
+
+tr:nth-child(even) {
+    background: #1c1c1c;
+}
+
+tr:nth-child(odd) {
+    background: #151515;
+}
+
+tr:hover {
+    background: #2a2a2a;
+}
+
+td a {
+    color: #ff4d4d;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+td a:hover {
+    color: #ff7373;
+}
+
+.erro {
+    background: #b30000;
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.sucesso {
+    background: #00994d;
+    color: #fff;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #777;
+    font-size: 13px;
+}
+
+
+@media (max-width: 600px) {
+    main {
+        width: 96%;
+        padding: 18px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 4px 3px;
+        font-size: 13px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
+
+.botao-dashboard {
+    display: inline-block;
+    width: 100%;
+    text-align: center;
+    padding: 12px 0;
+    margin: 8px 0;
+    font-size: 15px;
+    background: #ff4d4d;
+    color: #000;
+    border-radius: 6px;
+    transition: 0.2s;
+    font-weight: bold;
+}
+
+.botao-dashboard:hover {
+    background: #ff7373;
+}
+
+/* Botão menor (Criar conta) */
+.botao-menor {
+    padding: 6px 10px !important;
+    font-size: 13px !important;
+}
+
+.botao {
+    background: #ff4d4d;
+    color: #000;
+    padding: 10px 17px;
+    font-size: 15px;
+    border-radius: 6px;
+    display: inline-block;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
